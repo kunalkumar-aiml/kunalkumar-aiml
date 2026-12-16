@@ -1,104 +1,57 @@
 <div align="center">
 
-<img src="assets/hero.svg" width="100%" alt="Kunal Kumar — Software Developer | AI/ML Engineer" />
-<br/>
-<img src="assets/focus.svg" width="100%" alt="Software development primary focus and AI/ML complementary focus" />
+<img src="assets/hero.svg" width="100%" alt="Kunal Kumar, Software Developer and AI/ML Engineer. Building reliable software, engineering intelligent systems." />
 
-<br/>
+**Software Developer | Backend Engineering | AI/ML Systems**<br/>
+Primary language: **Python**
 
-<a href="https://www.linkedin.com/in/kunal-kumar-382b25336/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="mailto:kunalkumar.aiml@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-<img src="https://komarev.com/ghpvc/?username=kunalkumar-aiml&style=for-the-badge&color=7C3AED&label=PROFILE+VIEWS" />
+[LinkedIn](https://www.linkedin.com/in/kunal-kumar-382b25336/) · [Email](mailto:kunalkumar.aiml@gmail.com) · [Repositories](https://github.com/kunalkumar-aiml?tab=repositories)
 
 </div>
 
----
+Third-year B.Tech CSE (AI & ML) student at SRM Institute of Science and Technology, Kattankulathur, graduating in 2028. Looking for software engineering and backend internships, with AI/ML as my specialization.
 
-## 👨‍💻 About
+<img src="assets/software-engineering.svg" width="100%" alt="Software engineering: client, REST API, databases, services, Docker and GitHub Actions" />
 
-I'm **Kunal Kumar**, a 3rd-year B.Tech Computer Science student (AI & ML) at **SRM Institute of Science and Technology**.
+<img src="assets/ai-ml-architecture.svg" width="100%" alt="AI/ML specialization: data, neural models, AI agents and vector index" />
 
-My primary focus is **Software Development** — writing clean, reliable code, solving problems, and building useful applications. Alongside that, I'm developing my skills in **AI/ML engineering**, especially practical machine-learning and AI-powered systems.
+<img src="assets/technology-stack.svg" width="100%" alt="Python (primary), C++, C, Java. Backend: FastAPI, REST APIs, PostgreSQL, SQLite, SQL, DSA, OOP, Docker, GitHub Actions, AWS EC2. AI/ML: scikit-learn, XGBoost, PyTorch, OpenCV, LangGraph, RAG, FAISS, Ollama, MCP, NumPy, Pandas." />
 
-- 🎯 **Primary direction:** Software Development / Software Engineering
-- 🤖 **Additional focus:** AI/ML Engineering
-- 🧩 **Currently working on:** Python, DSA, problem solving, SQL, backend development and applied AI
-- 📚 **Foundation:** DBMS, Operating Systems, Probability & Statistics, Linear Algebra
-- 🤝 Interested in internships and opportunities to build production-minded software.
+## Projects
 
----
+<a href="https://github.com/kunalkumar-aiml/Recoup"><img src="assets/project-recoup.svg" width="100%" alt="Recoup, AI revenue recovery decision system" /></a>
 
-## 🧰 Technology Stack
+- Chooses a recovery action for a failed payment from estimated uplift net of cost (T-learner with calibrated gradient boosting), behind a fail-closed safety gate.
+- Atomic idempotency and server-side payment history, with concurrency, leakage and chaos tests.
+- Synthetic benchmark only: +18.2% net recovered value over "always retry" at seed 42, ranging from -0.5% to +49.1% across 3 seeds. These are not production results.
 
-### 01 / Programming Languages
+[View repository](https://github.com/kunalkumar-aiml/Recoup)
 
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
-  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
-</p>
+<a href="https://github.com/kunalkumar-aiml/CryptoSentinel"><img src="assets/project-cryptosentinel.svg" width="100%" alt="CryptoSentinel, crypto risk intelligence platform" /></a>
 
-### 02 / Software Development — Primary
+- A LangGraph pipeline that chains on-chain data, XGBoost wallet risk scoring with SHAP, an LSTM-with-attention price forecaster and FAISS retrieval into a report.
+- Served through FastAPI, with a Streamlit dashboard and Docker setup. The fraud model's built-in training path uses synthetic data.
 
-<p>
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
-  <img src="https://img.shields.io/badge/REST%20APIs-2563EB?style=for-the-badge&logo=fastapi&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
-</p>
+[View repository](https://github.com/kunalkumar-aiml/CryptoSentinel)
 
-**Core engineering areas:** Data Structures & Algorithms · Problem Solving · Object-Oriented Programming · Backend Development · REST API Design · Database Fundamentals
+<a href="https://github.com/kunalkumar-aiml/self-evolving-multi-agent-orchestrator"><img src="assets/project-orchestrator.svg" width="100%" alt="Self-Evolving Multi-Agent Orchestrator" /></a>
 
-### 03 / AI & Machine Learning — Additional Focus
+- Cyclic Planner, Coder, Reviewer and Meta-Agent flow that refines its own prompts over benchmark runs.
+- MCP server for filesystem and Git tools, a deterministic mock mode, unit tests and CI.
 
-<p>
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" />
-  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
-  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" />
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" />
-</p>
+[View repository](https://github.com/kunalkumar-aiml/self-evolving-multi-agent-orchestrator)
 
-**Exploring:** Machine Learning · Deep Learning foundations · LLM applications · Retrieval-Augmented Generation (RAG) · Vector Search · AI Agents
+<a href="https://github.com/kunalkumar-aiml/PRISM-Memory-Agent"><img src="assets/project-prism.svg" width="100%" alt="PRISM, persistent memory for mobile agents, team project" /></a>
 
----
+- Team MEGATRON's entry for Samsung ennovateX AX Hackathon 2026.
+- Three memory tiers (episodic, semantic, procedural) with salience-based promotion and FAISS retrieval.
 
-## 🚀 Selected Projects
+[View repository](https://github.com/kunalkumar-aiml/PRISM-Memory-Agent)
 
-| Project | What it explores |
-|---|---|
-| [**Recoup**](https://github.com/kunalkumar-aiml/Recoup) | Revenue recovery decision system for failed payments, combining decision logic and machine-learning signals. |
-| [**CryptoSentinel**](https://github.com/kunalkumar-aiml/CryptoSentinel) | AI-assisted crypto risk intelligence and analysis. |
-| [**cortex-agent**](https://github.com/kunalkumar-aiml/cortex-agent) | An agentic system designed to plan and execute tasks with browser/computer interaction. |
-| [**self-evolving-multi-agent-orchestrator**](https://github.com/kunalkumar-aiml/self-evolving-multi-agent-orchestrator) | Exploring orchestration and coordination across multiple AI agents. |
-| [**AI-Visual-Search-Engine**](https://github.com/kunalkumar-aiml/AI-Visual-Search-Engine) | Visual search project exploring image-based retrieval. |
+More: [cortex-agent](https://github.com/kunalkumar-aiml/cortex-agent) · [AI-Visual-Search-Engine](https://github.com/kunalkumar-aiml/AI-Visual-Search-Engine) · [Codeverse-3D](https://github.com/kunalkumar-aiml/Codeverse-3D)
 
----
+## Activity
 
-## 📈 GitHub Activity
+<img src="assets/activity.svg" width="100%" alt="GitHub contribution activity over the last 12 months" />
 
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=kunalkumar-aiml&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kunalkumar-aiml&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
-  <br/>
-  <img width="90%" src="https://github-readme-activity-graph.vercel.app/graph?username=kunalkumar-aiml&theme=tokyo-night&hide_border=true&area=true" alt="Contribution activity graph" />
-</div>
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/kunalkumar-aiml/kunalkumar-aiml/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution snake animation" />
-</div>
-
----
-
-<div align="center">
-
-### BUILD • LEARN • SHIP
-
-*Software first. AI-powered possibilities always.*
-
-</div>
+<img src="https://raw.githubusercontent.com/kunalkumar-aiml/kunalkumar-aiml/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution grid animation" />
