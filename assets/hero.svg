@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="390" viewBox="0 0 1200 390" role="img" aria-labelledby="title desc">
+<title id="title">Kunal Kumar — Software Developer and AI/ML Engineer</title>
+<desc id="desc">A dark futuristic developer banner with layered three-dimensional geometric shapes and glowing accents.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#080D1C"/><stop offset=".55" stop-color="#111A35"/><stop offset="1" stop-color="#1A1040"/></linearGradient>
+ <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#67E8F9"/><stop offset="1" stop-color="#2563EB"/></linearGradient>
+ <linearGradient id="violet" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#C084FC"/><stop offset="1" stop-color="#6D28D9"/></linearGradient>
+ <linearGradient id="pink" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#F0ABFC"/><stop offset="1" stop-color="#9333EA"/></linearGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="12" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#8295C8" stroke-opacity=".12" stroke-width="1"/></pattern>
+</defs>
+<rect width="1200" height="390" rx="28" fill="url(#bg)"/>
+<rect width="1200" height="390" rx="28" fill="url(#grid)"/>
+<circle cx="1000" cy="100" r="170" fill="#7137D8" opacity=".13" filter="url(#glow)"/>
+<circle cx="900" cy="310" r="150" fill="#0891B2" opacity=".12" filter="url(#glow)"/>
+<!-- 3D layered prism -->
+<g transform="translate(860 55)">
+ <path d="M120 10 235 76 120 142 5 76Z" fill="url(#cyan)" opacity=".95"/>
+ <path d="M5 76 120 142 120 275 5 208Z" fill="#164E86"/>
+ <path d="M235 76 120 142 120 275 235 208Z" fill="#312E81"/>
+ <path d="M120 10 235 76 120 142 5 76Z" fill="none" stroke="#A5F3FC" stroke-width="2"/>
+ <path d="M120 142V275M5 76V208L120 275 235 208V76" fill="none" stroke="#A5F3FC" stroke-opacity=".7" stroke-width="2"/>
+ <path d="M120 10 120 142 5 76M120 142 235 76" fill="none" stroke="#E0F2FE" stroke-opacity=".45"/>
+</g>
+<g transform="translate(1030 205)" opacity=".9">
+ <path d="M55 0 110 32 55 64 0 32Z" fill="url(#pink)"/>
+ <path d="M0 32 55 64V128L0 96Z" fill="#6B21A8"/>
+ <path d="M110 32 55 64V128L110 96Z" fill="#4C1D95"/>
+</g>
+<g transform="translate(790 245)" opacity=".85">
+ <path d="M45 0 90 26 45 52 0 26Z" fill="url(#violet)"/>
+ <path d="M0 26 45 52V104L0 78Z" fill="#5B21B6"/>
+ <path d="M90 26 45 52V104L90 78Z" fill="#312E81"/>
+</g>
+<g fill="none" stroke="#67E8F9" stroke-opacity=".35"><path d="M760 45h-55v55M1120 40h35v35M760 330h-35v-35"/></g>
+<g font-family="Inter,Segoe UI,Arial,sans-serif">
+ <text x="72" y="105" fill="#A5F3FC" font-size="17" letter-spacing="5" font-weight="700">DEVELOPER PORTFOLIO</text>
+ <text x="68" y="180" fill="#F8FAFC" font-size="58" font-weight="800" letter-spacing="-2">KUNAL KUMAR</text>
+ <rect x="72" y="207" width="5" height="42" rx="2" fill="#67E8F9"/>
+ <text x="96" y="237" fill="#E2E8F0" font-size="28" font-weight="650">Software Developer</text>
+ <text x="96" y="275" fill="#C4B5FD" font-size="23" font-weight="550">AI/ML Engineer</text>
+ <text x="72" y="330" fill="#94A3B8" font-size="17" letter-spacing="1.2">BUILDING SOFTWARE  /  EXPLORING INTELLIGENT SYSTEMS</text>
+</g>
+</svg>
